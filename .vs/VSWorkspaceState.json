@@ -1,0 +1,18 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\eCommerce-master",
+    "\\eCommerce-master\\eCommerceClient",
+    "\\eCommerce-master\\eCommerceClient\\src",
+    "\\eCommerce-master\\eCommerceClient\\src\\app",
+    "\\eCommerce-master\\eCommerceClient\\src\\app\\models",
+    "\\eCommerce-master\\eCommerceServer",
+    "\\eCommerce-master\\eCommerceServer\\Controllers",
+    "\\eCommerce-master\\eCommerceServer\\DTOs",
+    "\\eCommerce-master\\eCommerceServer\\Enums",
+    "\\eCommerce-master\\eCommerceServer\\Mapping",
+    "\\eCommerce-master\\eCommerceServer\\Migrations"
+  ],
+  "SelectedNode": "\\eCommerce-master\\eCommerceServer\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+  "PreviewInSolutionExplorer": false
+}

@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Migrations\\ApplicationDbContextModelSnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:eCommerce-master\\eCommerceServer\\Migrations\\ApplicationDbContextModelSnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Mapping\\MappingProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:eCommerce-master\\eCommerceServer\\Mapping\\MappingProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Enums\\OrderStatusEnum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:eCommerce-master\\eCommerceServer\\Enums\\OrderStatusEnum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\DTOs\\RegisterDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:eCommerce-master\\eCommerceServer\\DTOs\\RegisterDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\DTOs\\LoginDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:eCommerce-master\\eCommerceServer\\DTOs\\LoginDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Controllers\\ShoppingCartsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:eCommerce-master\\eCommerceServer\\Controllers\\ShoppingCartsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Controllers\\ProductsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:eCommerce-master\\eCommerceServer\\Controllers\\ProductsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Controllers\\OrdersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:eCommerce-master\\eCommerceServer\\Controllers\\OrdersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:eCommerce-master\\eCommerceServer\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:eCommerce-master\\eCommerceServer\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceClient\\src\\app\\models\\decode.model.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:eCommerce-master\\eCommerceClient\\src\\app\\models\\decode.model.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceClient\\src\\app\\components\\home\\home.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:eCommerce-master\\eCommerceClient\\src\\app\\components\\home\\home.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "eCommerce-master\\eCommerceServer\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "eCommerce-master\\eCommerceServer\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T04:57:02.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Mapping\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "eCommerce-master\\eCommerceServer\\Mapping\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Mapping\\MappingProfile.cs",
+              "RelativeToolTip": "eCommerce-master\\eCommerceServer\\Mapping\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T04:56:57.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderStatusEnum.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Enums\\OrderStatusEnum.cs",
+              "RelativeDocumentMoniker": "eCommerce-master\\eCommerceServer\\Enums\\OrderStatusEnum.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Enums\\OrderStatusEnum.cs",
+              "RelativeToolTip": "eCommerce-master\\eCommerceServer\\Enums\\OrderStatusEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T04:56:53.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "eCommerce-master\\eCommerceServer\\DTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "eCommerce-master\\eCommerceServer\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T04:56:49.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "eCommerce-master\\eCommerceServer\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "eCommerce-master\\eCommerceServer\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T04:56:47.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ShoppingCartsController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Controllers\\ShoppingCartsController.cs",
+              "RelativeDocumentMoniker": "eCommerce-master\\eCommerceServer\\Controllers\\ShoppingCartsController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Controllers\\ShoppingCartsController.cs",
+              "RelativeToolTip": "eCommerce-master\\eCommerceServer\\Controllers\\ShoppingCartsController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T04:56:40.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "eCommerce-master\\eCommerceServer\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "eCommerce-master\\eCommerceServer\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T04:56:39.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "eCommerce-master\\eCommerceServer\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "eCommerce-master\\eCommerceServer\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T04:56:35.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "eCommerce-master\\eCommerceServer\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "eCommerce-master\\eCommerceServer\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T04:56:33.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "eCommerce-master\\eCommerceServer\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceServer\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "eCommerce-master\\eCommerceServer\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T04:56:01.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "decode.model.ts",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceClient\\src\\app\\models\\decode.model.ts",
+              "RelativeDocumentMoniker": "eCommerce-master\\eCommerceClient\\src\\app\\models\\decode.model.ts",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceClient\\src\\app\\models\\decode.model.ts",
+              "RelativeToolTip": "eCommerce-master\\eCommerceClient\\src\\app\\models\\decode.model.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-05-03T04:55:52.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "home.component.css",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceClient\\src\\app\\components\\home\\home.component.css",
+              "RelativeDocumentMoniker": "eCommerce-master\\eCommerceClient\\src\\app\\components\\home\\home.component.css",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\eCommerce-master\\eCommerce-master\\eCommerceClient\\src\\app\\components\\home\\home.component.css",
+              "RelativeToolTip": "eCommerce-master\\eCommerceClient\\src\\app\\components\\home\\home.component.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-03T04:55:43.155Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
